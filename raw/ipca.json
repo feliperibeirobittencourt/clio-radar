@@ -1,6 +1,6 @@
 {
   "fonte": "BCB SGS série 433 (IPCA mensal)",
-  "atualizadoEm": "2026-11-10T19:04:13.239Z",
+  "atualizadoEm": "2026-12-11T04:59:52.919Z",
   "serie": [
     {
       "mes": "2014-01",
@@ -613,6 +613,10 @@
     {
       "mes": "2026-09",
       "variacaoPct": 0.82
+    },
+    {
+      "mes": "2026-10",
+      "variacaoPct": 0.14
     }
   ]
 }
